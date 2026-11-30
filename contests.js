@@ -9,7 +9,7 @@
    link   : 공식 공고 또는 공고 모음 페이지
    ========================================================= */
 window.CONTESTS = {
-  updated: "2026-11-27",
+  updated: "2026-11-30",
   cadence: "매주 월요일 자동 업데이트",
 
   items: [
@@ -20,11 +20,11 @@ window.CONTESTS = {
       fit: "참가", why: "3주 준비, BLASH 팀으로 참가",
     },
     {
-      id: "db-ifc-17", kind: "공모전", name: "DB보험금융공모전 (제17회 예상)",
-      host: "DB김준기문화재단", start: "2026-12-01", end: "2027-02-27", est: true,
+      id: "db-ifc-17", kind: "공모전", name: "제17회 DB보험금융공모전",
+      host: "DB김준기문화재단", start: "2026-12-01", end: "2027-02-28",
       fit: "★★★", why: "겨울방학 메인. 개인 또는 2인 1팀, 논문·기획안. 분야: 보험·은행 / 증권·자산운용 / 경제. 코스피 폭락 VaR·ES 분석 논문으로 참가",
-      note: "16회: 91팀 수상, 대상 500만원, 해외 금융탐방. 심사 기준에 실용성·현실 적용 가능성·연구의 한계",
-      link: "https://ideafin.dbfoundation.or.kr/invitation/notice/1825",
+      note: "공식 일정: 신청서 접수 12.1~2.28, 응모작 접수 2.1~2.28. 16회: 91팀 수상, 대상 500만원, 해외 금융탐방",
+      link: "https://www.dbifc.co.kr/fec/fecInfo/handbook",
     },
     {
       id: "kiwoom-winter", kind: "대외활동", name: "키움증권 대학생 서포터즈 (겨울)",
@@ -64,6 +64,13 @@ window.CONTESTS = {
       fit: "선택", why: "11월 본선 PT. FRM 시험과 겹친다. 보험사 쪽으로 기울 때만",
       note: "작년: 금융감독원장상, 생명·손해보험협회장상",
       link: "https://dazabi.com/insurance_magazine/article.php?id=4605",
+    },
+    {
+      id: "fss-press", kind: "대외활동", name: "금융감독원 대학생 기자단 (제25기 예상)",
+      host: "금융감독원", start: "2027-01-12", end: "2027-01-21", est: true,
+      fit: "★", why: "전국 대학생 대상이고 감독기관 이해에 도움. 활동이 1년이라 FRM 공부 시간과 저울질",
+      note: "24기: 1월 12~21일 접수, 15명 내외 선발, 활동 2월~이듬해 1월",
+      link: "https://www.fss.or.kr/",
     },
     {
       id: "bok-yes", kind: "대외활동", name: "한국은행 대학생 서포터즈 (YES)",
