@@ -14,10 +14,10 @@ window.CONTESTS = {
 
   items: [
     {
-      id: "hd-samho", kind: "경진대회", name: "HD현대삼호 기업분석 경진대회",
-      host: "HD현대삼호", start: null, end: null, when: "2026년 하반기",
-      joined: "예선 통과 (17팀 중 10팀) · 12월 최종 발표",
-      fit: "참가", why: "3주 준비, BLASH 팀으로 참가",
+      id: "hd-samho", kind: "경진대회", name: "2026 지역기업 분석 경진대회 (HD현대삼호)",
+      host: "전남대학교 앵커사업단 · 경영대학", start: null, end: null, when: "2026년 11월 30일 발표·시상",
+      joined: "우수상 (2위) · 상금 50만원",
+      fit: "수상", why: "16팀 중 본선 10팀, 수상 6팀. 3인 팀으로 HD현대삼호 기업·채용 분석 발표",
     },
     {
       id: "db-ifc-17", kind: "공모전", name: "제17회 DB보험금융공모전",

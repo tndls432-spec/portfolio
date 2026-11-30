@@ -62,11 +62,18 @@ window.PORTFOLIO = {
       cover: { kind: "spiral", colors: ["#111", "#fff"] },
     },
     {
-      id: "hd-contest", label: "HD현대삼호 경진대회", category: "blash", type: "detail", x: 60, y: 14,
-      cover: { kind: "orb", colors: ["#f6f6f6", "#1638d8"] },
-      meta: "2026 · 기업분석 경진대회 · 예선 통과 (17팀 중 10팀)",
-      description: "HD현대삼호 기업분석 경진대회. 3주간 준비해 17팀 중 10팀이 오르는 예선을 통과했고, 최종 발표를 앞두고 있습니다.",
-      tags: ["기업분석", "조선업", "발표", "팀 프로젝트"],
+      id: "hd-contest", label: "지역기업 분석 경진대회 우수상", category: "blash", type: "detail", x: 60, y: 14,
+      cover: { kind: "type", text: "2nd", colors: ["#1638d8", "#ffffff"] },
+      meta: "2026.11.30 · 전남대 앵커사업단·경영대학 주최 · 우수상 (2위) · 상금 50만원",
+      description: "HD현대삼호를 분석한 2026 지역기업 분석 경진대회에서 우수상(2위)을 받았습니다. 16팀 중 10팀이 본선에 올랐고, 그중 6팀이 수상했습니다. 수학과 1명과 경제학부 2명으로 이뤄진 3인 팀으로 참가했고, 30장 분량의 기업 분석과 채용 분석을 발표했습니다.",
+      tags: ["기업분석", "조선업", "DART 분석", "시나리오 분석", "발표"],
+      sections: [
+        { h: "기업 분석", body: "조선업을 '계약과 건조 사이의 시차'로 설명했습니다. 선가는 계약 때 고정되고 원가(후판, 인건비, 환율)는 2~3년 건조 기간 내내 변하기 때문에, 고선가 수주 물량이 인도될 때 이익률이 오릅니다. DART 사업보고서로 이를 확인했습니다. 2023→2025년 매출은 1.35배인데 영업이익은 4.5배였고, 영업이익률은 5.1%에서 16.9%로 올랐습니다." },
+        { h: "리스크 관점에서 본 핵심", body: "① 환율: 매출의 약 96%가 수출, 대부분 달러 결제 → 환율 민감도와 헤지 ② 원가: 계약 선가 대비 후판·인건비 변동이 마진을 결정 ③ 집중: 사업이 상선 건조 100%라 컨테이너·LNG 발주 사이클이 꺾이면 매출과 이익이 함께 하락 ④ 공급: 엔진·화물창 공급처가 제한적 ⑤ 2027~2030 시나리오: 잔고 인도 구간(단기)과 중국 증설·운임 정상화 구간(기본), 상·하방 변수를 나눠 분석" },
+        { h: "구조 분석과 전략", body: "PEST로 외부 환경을, 5 Forces로 경쟁 압력을 정리했습니다. 국내 경쟁사(한화오션, 삼성중공업)와 사업 구성을 비교했고, SWOT에서 공정 정보 연계(ST)와 작업기준 확산(WO) 전략을 제안했습니다." },
+        { h: "채용 분석", body: "3개년 신입 공고 9건을 분석해 직무 지도를 만들었습니다. 직무별 요구 역량과 현재 수준을 진단하고, 학년별 준비 로드맵과 채용 프로세스 변화(AI 활용 역량 검사 신설)를 정리했습니다." },
+      ],
+      links: [{ label: "발표자료 보기", href: "#/ppt-hd" }],
     },
     {
       id: "p-defense", label: "방위산업 분석", category: "blash", type: "detail", x: 17, y: 30,
@@ -125,7 +132,7 @@ window.PORTFOLIO = {
       id: "awards", label: "수상·성과", type: "list", x: 72, y: 12,
       cover: { kind: "type", text: "1st", colors: ["#111", "#ffcf3a"] },
       entries: [
-        { year: "2026", title: "HD현대삼호 기업분석 경진대회", note: "예선 통과 (17팀 중 10팀) · 최종 발표 예정" },
+        { year: "2026", title: "지역기업 분석 경진대회 우수상 (2위)", note: "HD현대삼호 분석 · 본선 10팀 중 수상 6팀 · 상금 50만원" },
         { year: "2026", title: "전남대 수학과 2-1 학기 학과 1등", note: "학점 4.29 · 학과 누적 2등" },
       ],
     },
@@ -152,10 +159,10 @@ window.PORTFOLIO = {
       cover: { kind: "slides", colors: ["#1c1c1c", "#ff7a1a"] },
     },
     {
-      id: "ppt-hd", label: "HD현대삼호 발표", category: "ppt", type: "slides", x: 62, y: 76,
+      id: "ppt-hd", label: "HD현대삼호 분석 발표", category: "ppt", type: "slides", x: 62, y: 76,
       cover: { kind: "slides", colors: ["#f2f2f2", "#1638d8"] },
-      meta: "경진대회 최종 발표",
-      // pdf: "assets/hd-samho.pdf",
+      meta: "2026 지역기업 분석 경진대회 우수상 · 30쪽",
+      pdf: "assets/regional-contest-2026.pdf",
     },
     {
       id: "ppt-lilly", label: "일라이릴리 발표", category: "ppt", type: "slides", x: 30, y: 70,
