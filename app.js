@@ -117,14 +117,14 @@
   function enableIconDrag(el, it) {
     let start = null;
     el.addEventListener("pointerdown", (e) => {
-      if (isMobile() || e.button !== 0) return;
+      if (isMobile() || e.pointerType !== "mouse" || e.button !== 0) return;
       start = { px: e.clientX, py: e.clientY, x: it._pos.x, y: it._pos.y, moved: false };
       el.setPointerCapture(e.pointerId);
     });
     el.addEventListener("pointermove", (e) => {
       if (!start) return;
       const dx = e.clientX - start.px, dy = e.clientY - start.py;
-      if (!start.moved && Math.hypot(dx, dy) < 5) return;
+      if (!start.moved && Math.hypot(dx, dy) < 8) return;
       start.moved = true;
       el.classList.add("is-dragging");
       const x = Math.min(98, Math.max(2, start.x + (dx / desktop.clientWidth) * 100));
@@ -166,6 +166,7 @@
         <button class="win__dot win__dot--max" aria-label="최대화"></button>
         <button class="win__back" hidden>‹ 뒤로</button>
         <span class="win__title"></span>
+        <button class="win__x" aria-label="창 닫기">✕</button>
       </div>
       <div class="win__body"></div>`;
     layer.appendChild(el);
@@ -181,6 +182,7 @@
     el.dataset.root = id;
 
     $(".win__dot--close", el).onclick = () => closeWin(id);
+    $(".win__x", el).onclick = () => closeWin(id);
     $(".win__dot--min", el).onclick = () => closeWin(id);
     $(".win__dot--max", el).onclick = () => el.classList.toggle("is-max");
     $(".win__back", el).onclick = () => { state.stack.pop(); renderInto(state); };

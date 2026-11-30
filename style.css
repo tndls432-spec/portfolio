@@ -34,6 +34,7 @@ button { font: inherit; color: inherit; }
   transform: scale(1.04);
   transition: opacity 1.4s ease, transform 2.4s cubic-bezier(.2,.8,.2,1);
   pointer-events: none;
+  z-index: 0;
 }
 .hero.is-in { opacity: 1; transform: scale(1); }
 .hero::after { /* soft vignette into background */
@@ -59,6 +60,7 @@ button { font: inherit; color: inherit; }
   width: min(100vw, 1320px);
   height: calc(100vh - 110px);
   transform: translateX(-50%);
+  z-index: 1;
 }
 .icon {
   position: absolute;
@@ -176,6 +178,11 @@ button { font: inherit; color: inherit; }
   font-size: 13px; color: #666; padding: 4px 6px; border-radius: 6px;
 }
 .win__back:hover { background: rgba(0,0,0,.06); }
+.win__x {
+  margin-left: auto; width: 30px; height: 30px; border: 0; border-radius: 8px;
+  background: rgba(0,0,0,.06); color: #333; font-size: 15px; line-height: 1; cursor: pointer;
+}
+.win__x:hover { background: rgba(0,0,0,.12); }
 .win__body { flex: 1; overflow: auto; padding: 28px 32px 36px; }
 
 /* --- window content --- */
@@ -242,7 +249,7 @@ button { font: inherit; color: inherit; }
     display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px 4px;
     padding: 64px 16px 130px;
   }
-  .icon { position: static; width: auto; margin: 0; }
+  .icon { position: static; width: auto; margin: 0; touch-action: manipulation; }
   .icon__label { font-size: 11px; }
   .dock { gap: 6px; padding: 7px 8px; bottom: 12px; max-width: calc(100vw - 24px); overflow-x: auto; }
   .dock__item { width: 40px; height: 40px; flex: none; }
@@ -251,6 +258,8 @@ button { font: inherit; color: inherit; }
   .dock__item::after { display: none; }
   .win, .win.is-max { left: 0 !important; top: 0 !important; width: 100vw; height: 100dvh; border-radius: 0; }
   .win__body { padding: 22px 18px 110px; }
+  .win__bar { height: 52px; }
+  .win__x { width: 40px; height: 40px; font-size: 18px; }
   .profile { grid-template-columns: 1fr; }
   .h-title { font-size: 28px; }
   .gallery { grid-template-columns: 1fr; }
