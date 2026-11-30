@@ -316,3 +316,10 @@ button { font: inherit; color: inherit; }
   .dl li { grid-template-columns: 64px 1fr; }
   .dl__date { display: none; }
 }
+
+/* gallery with captions */
+.gallery figure { margin: 0; }
+.gallery figure.is-wide { grid-column: 1 / -1; }
+.gallery figure.is-wide img { max-height: 520px; width: auto; max-width: 100%; margin: 0 auto; }
+.gallery figure img { border: 1px solid var(--line); }
+.gallery figcaption { margin-top: 6px; font-size: 12px; line-height: 1.5; color: var(--muted); text-align: center; }

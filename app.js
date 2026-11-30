@@ -353,7 +353,10 @@
         ${tagsHTML(it.tags)}
         <p class="p">${esc(it.description || "")}</p>
         ${(it.sections || []).map((s) => `<h2 class="sec__h">${esc(s.h)}</h2><p class="p">${esc(s.body)}</p>`).join("")}
-        ${it.images && it.images.length ? `<div class="gallery">${it.images.map((s) => `<img src="${esc(s)}" alt="" loading="lazy">`).join("")}</div>` : ""}
+        ${it.images && it.images.length ? `<div class="gallery">${it.images.map((im) => {
+          const g = typeof im === "string" ? { src: im } : im;
+          return `<figure class="${g.wide ? "is-wide" : ""}"><a href="${esc(g.src)}" target="_blank" rel="noopener"><img src="${esc(g.src)}" alt="${esc(g.caption || "")}" loading="lazy"></a>${g.caption ? `<figcaption>${esc(g.caption)}</figcaption>` : ""}</figure>`;
+        }).join("")}</div>` : ""}
         ${linksHTML(it.links)}`;
     },
 
